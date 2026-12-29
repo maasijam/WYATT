@@ -3,7 +3,6 @@
 Drum machine for the [WYATT](https://github.com/maasijam/WYATT) Eurorack module: four slots with samples or drum sounds of
 **Mutable Instruments Plaits and Peaks**, a step sequencer in the spirit of the
 [performer](https://github.com/westlicht/performer) and a random generator with common rhythms, Euclidean and random patterns.
-Pages, modulation, MIDI and presets are built like WYATT plax, chloe and betty.
 
 Version 0.7 runs on the module. The details were checked in simulations on a PC (see [Checks](#checks)).
 
