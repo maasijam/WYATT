@@ -253,8 +253,6 @@ polymeter come from the performer by Simon Kallweit, no code of it is included.
 MIT, see [LICENSE](LICENSE). The licenses of the third-party code are in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md). This firmware is
 not an official product of Mutable Instruments.
 
-Versions 0.1 to 0.4 contained the drum map of Mutable Instruments Grids and were under GPL-3.0. Later versions contain no code or data of it.
-
 Developed with the help of Claude (Anthropic).
 
 ## Versions
