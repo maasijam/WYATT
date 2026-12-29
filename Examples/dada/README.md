@@ -7,6 +7,8 @@ Pages, modulation, MIDI and presets are built like WYATT plax, chloe and betty.
 
 Version 0.7 runs on the module. The details were checked in simulations on a PC (see [Checks](#checks)).
 
+**Video tutorial:** [dada on YouTube](https://youtu.be/rlBE6thAd0s) (6 minutes, made with version 0.4)
+
 ![Start page](docs/preview_beat.png)
 
 ## Features
@@ -30,7 +32,8 @@ cd WYATT/Examples/dada
 make
 make program-dfu      # or firmware/dada-0.7.bin with the Daisy Web Programmer
 ```
-If the folder lives elsewhere: `make WYATT_DIR=/path/to/WYATT`.
+If the folder lives elsewhere: `make WYATT_DIR=/path/to/WYATT`. `Makefile.txt`, if present, is a copy of `Makefile`; if there is
+no `Makefile`, rename it.
 
 The app type is `BOOT_SRAM`, so the Daisy bootloader must be installed. The firmware can also be started from the SD
 card with the WYATT launcher: copy `dada-0.7.bin` to `/firmware`.
