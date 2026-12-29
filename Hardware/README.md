@@ -8,3 +8,7 @@
 ![maasijam wyatt back](Images/DSC00860.jpg)
 ![maasijam wyatt pcbs](Images/DSC00861.jpg)
 ![maasijam wyatt components](Images/DSC00862.jpg)
+
+## License
+[CC BY-NC-SA 4.0](LICENSE). Copyright (c) 2026 maasijam. Parts of the schematic are based on the Daisy Patch by Electrosmith, Corp.
+(MIT License), see [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
