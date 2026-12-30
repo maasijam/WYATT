@@ -22,8 +22,6 @@ C_INCLUDES += -I. -I$(WYATT_DIR)
 
 OPT = -Os
 
-LDFLAGS += -Wl,--no-warn-rwx-segments
-
 C_SOURCES = oled_font_9x14.c
 
 CPP_SOURCES = \
