@@ -5,11 +5,13 @@
 | [libDaisy](https://github.com/electro-smith/libDaisy) | submodule `libDaisy`, `libDaisyCustom/encoderNoSwitch.*` (modified encoder class) | 2019 Electrosmith | MIT |
 | [DaisySP](https://github.com/electro-smith/DaisySP) | submodule `DaisySP`, `common/osc_lfo.*` (modified oscillator) | 2020 Electrosmith, Corp. | MIT |
 | [STM32-ILI9341](https://github.com/martnak/STM32-ILI9341) | values of the display settings in `Tft` | 2017 martnak | MIT |
-| [Spotykach](https://github.com/Synthux-Academy/Spotykach) | `Examples/launcher/syscalls.cpp`, parts of dada | 2026 Synthux Academy | MIT |
+| [Spotykach](https://github.com/Synthux-Academy/Spotykach) | `Examples/launcher/syscalls.cpp`, parts of dada and grainstorm | 2026 Synthux Academy | MIT |
+| [Grainwaves](https://github.com/TurpinL/Grainwaves) | granular engine of grainstorm (ported) | TurpinL | with permission of the author, no license file yet |
+| [DaisySP-LGPL](https://github.com/electro-smith/DaisySP-LGPL) | reverb of grainstorm, submodule in `DaisySP` | 2023 Electrosmith, Corp. and others | [LGPL-2.1](Examples/grainstorm/LICENSE-LGPL-2.1) |
 | Font 9x14, derived from the X11 font 9x15 | `oled_font_9x14.c` in the examples | - | public domain |
 
 The submodules contain more code by others, see the license files there. Each firmware can have its own list, for example
-[dada](Examples/dada/THIRD_PARTY_LICENSES.md). For the hardware see [Hardware](Hardware/THIRD_PARTY_LICENSES.md).
+[dada](Examples/dada/THIRD_PARTY_LICENSES.md) and [grainstorm](Examples/grainstorm/THIRD_PARTY_LICENSES.md). For the hardware see [Hardware](Hardware/THIRD_PARTY_LICENSES.md).
 
 ## MIT License
 
