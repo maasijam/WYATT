@@ -1,4 +1,4 @@
-// WYATT dada - MIDI notes, clock and CC via TRS (from WYATT betty / gene / spock)
+// WYATT dada - MIDI notes, clock and CC via TRS
 #include "midi_map.h"
 #include "app.h"
 #include "flash.h"

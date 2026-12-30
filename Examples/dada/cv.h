@@ -11,7 +11,7 @@
 namespace app {
 namespace cv {
 
-// Stored in QSPI flash (same format and location as spock and gene:
+// Stored in QSPI flash (same format and location in several WYATT firmwares:
 // the calibration belongs to the module and survives a firmware change)
 struct Calibration {
     uint32_t magic;

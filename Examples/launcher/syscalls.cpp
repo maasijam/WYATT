@@ -1,4 +1,4 @@
-// WYATT launcher: taken from WYATT spock. Ported from Spotykach (c) Synthux Academy, MIT License - https://github.com/Synthux-Academy/Spotykach
+// WYATT launcher: ported from Spotykach (c) Synthux Academy, MIT License - https://github.com/Synthux-Academy/Spotykach
 // Minimal newlib syscall stubs.
 //
 // There's no OS underneath this firmware, so none of these can do anything

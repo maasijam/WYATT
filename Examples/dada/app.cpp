@@ -94,7 +94,7 @@ float KnobPosition(int pot)
 }
 
 // -----------------------------------------------------------------------------
-// Gate input with the resolution of one sample (from WYATT betty): an interrupt notes the time of every edge
+// Gate input with the resolution of one sample: an interrupt notes the time of every edge
 // -----------------------------------------------------------------------------
 struct Edge { uint32_t tick; bool level; };
 static constexpr uint32_t kEdges = 32;

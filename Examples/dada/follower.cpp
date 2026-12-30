@@ -1,4 +1,4 @@
-// WYATT dada: envelope follower from WYATT spock. Ported from Spotykach (c) Synthux Academy, MIT License - https://github.com/Synthux-Academy/Spotykach
+// WYATT dada: envelope follower, ported from Spotykach (c) Synthux Academy, MIT License - https://github.com/Synthux-Academy/Spotykach
 //
 // Different from Spotykach: level (RMS) instead of its square and GAIN in dB, usable for quiet and loud signals.
 // Same scaling in all WYATT firmwares.
@@ -6,7 +6,7 @@
 #include "daisysp.h"
 #include <math.h>
 
-using namespace spock;
+using namespace dada;
 
 Follower::Follower():
 _value	{ 0.f },

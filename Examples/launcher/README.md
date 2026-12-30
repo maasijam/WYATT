@@ -76,8 +76,8 @@ make program-dfu
 Version 0.3 was tried on the module and works.
 
 On a PC with version 0.1. The start code has not changed since then:
-- The start code and the original Daisy bootloader v6.4 in a CPU emulator: spock 0.31, gene 0.18, morgan 0.12 and
-  grainstorm 0.21 are reached at their entry point with an unchanged program in the SRAM.
+- The start code and the original Daisy bootloader v6.4 in a CPU emulator: grainstorm 0.21 and three other
+  firmwares are reached at their entry point with an unchanged program in the SRAM.
 - File list, checks and internal copy with simulated card and flash, including a power loss at every step of saving.
 
 ## Files

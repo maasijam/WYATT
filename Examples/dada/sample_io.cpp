@@ -1,4 +1,4 @@
-// WYATT dada - samples from the SD card (WAV reader from WYATT dira / spock)
+// WYATT dada - samples from the SD card
 //
 // Files are read in small pieces in the main loop while the audio keeps running. Each slot has two buffers: a new sample
 // is loaded into the one that is not playing.

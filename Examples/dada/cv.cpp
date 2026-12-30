@@ -15,7 +15,7 @@ using namespace daisy;
 namespace app {
 namespace cv {
 
-// like spock and gene: same magic and flash location, the calibration belongs to the module
+// shared with other WYATT firmwares: same magic and flash location, the calibration belongs to the module
 static constexpr uint32_t kMagic       = 0x53504B31; // "SPK1"
 static constexpr uint32_t kFlashOffset = 4096 * 16;  // 64 KB
 static constexpr float    kDefPerVolt  = 0.2f;       // +-5 V -> +-1
@@ -74,7 +74,7 @@ static float lfo_freq(int speed, int range)
 }
 
 static Lfo                lfo[2];
-static spock::Follower follower[2];
+static dada::Follower follower[2];
 static volatile uint8_t   follow_src[2] = { EF_IN_L, EF_IN_R };
 static volatile float     src_val[kModSources] = {};
 static volatile float     mod[MT_COUNT] = {};

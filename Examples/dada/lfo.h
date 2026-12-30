@@ -1,4 +1,4 @@
-// WYATT dada - simple LFO (from WYATT gene / spock)
+// WYATT dada - simple LFO
 #pragma once
 
 #include <cmath>

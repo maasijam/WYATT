@@ -1,7 +1,7 @@
-// WYATT dada: envelope follower from WYATT spock. Ported from Spotykach (c) Synthux Academy, MIT License - https://github.com/Synthux-Academy/Spotykach
+// WYATT dada: envelope follower, ported from Spotykach (c) Synthux Academy, MIT License - https://github.com/Synthux-Academy/Spotykach
 #pragma once
 
-namespace spock {
+namespace dada {
 
 class Follower {
 public:
